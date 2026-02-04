@@ -1,4 +1,4 @@
-# Programming Assignment 8 - Dictionary ADT
+# Dictionary ADT
 
 The file **Dictionary.cpp** has implementation of the **Dictionary** Data Structure with help of **Red Black Tree (RBT)**.
 
